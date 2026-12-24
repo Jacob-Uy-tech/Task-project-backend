@@ -4,7 +4,10 @@ const app = express();
 // CORS configuration
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://your-frontend.onrender.com"],
+    origin: [
+      "http://localhost:5173",
+      "https://mernstack-task-project.onrender.com",
+    ],
   }),
 );
 
